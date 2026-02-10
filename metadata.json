@@ -1,0 +1,8 @@
+{
+  "name": "Radical Retro Ski-O-Matic",
+  "description": "A 90s-themed 'Saved by the Bell' style virtual try-on app where you talk to a radical assistant to get decked out in neon ski gear.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
